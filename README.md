@@ -36,7 +36,7 @@ I can model the data, automate how it gets there, *and* write the application ar
 | [**License Recharge Dashboard**](https://github.com/ShariieG/License-Recharge-Dashboard) | Quarterly recharge of Microsoft 365 licence costs to 20+ departments, with an auditable cost-allocation model | `Power BI` `Data Modelling` `Finance` |
 | [**Secure Prison Communications Analytics**](https://github.com/ShariieG/Secure-Prison-Communications-Analytics-Dashboard) | SOC-style command centre over call detail records: answer-seizure ratio, drop rate, access violations | `Power BI` `CDR Modelling` `DAX` |
 | [**Customer Churn Analysis (Excel)**](https://github.com/ShariieG/Churn-Excel-Dashboard) | 6,687 telecom customers: 26.9% churn overall, 46.3% on month-to-month contracts, 61.8% in California | `Excel` `PivotTables` `Power Query` |
-| [**COVID-19 Data Analysis**](https://github.com/ShariieG/Covid-analysis-project) | Cleaning, EDA and time-series visualisation of cases, recoveries and deaths | `Python` `Pandas` `Seaborn` `Jupyter` |
+| [**COVID-19 Data Analysis**](https://github.com/ShariieG/Covid-analysis-project) | South Africa's first 100 days of COVID-19: cleaning and time-series visualisation of cases, recoveries and deaths | `Python` `Pandas` `Matplotlib` `Jupyter` |
 
 > Dashboards built on client or company data use synthetic or anonymised sample data. Each repo explains its data.
 
@@ -48,7 +48,7 @@ I can model the data, automate how it gets there, *and* write the application ar
 |---|---|---|
 | [**ParkEasy**](https://github.com/ShariieG/Park-Easy-BackEnd) | Parking management backend: booking, gate entry with a 15-minute grace period, duration tracking and fee calculation | `Java` `OOP` |
 | [**Moodifyx**](https://github.com/ShariieG/Moodifyx) | Desktop music player that picks songs to match your mood, with text-based mood detection and your own uploads | `Java Swing` `Audio` |
-| [**TechResuMake**](https://github.com/ShariieG/TechResuMake) | Resume builder with templates, scoring and live preview | `Java Swing` `File I/O` |
+| [**TechResuMake**](https://github.com/ShariieG/TechResuMake) | Tabbed resume builder: fill in each section, then generate a formatted resume in one click | `Java Swing` `File I/O` |
 | [**Vehicle Registration**](https://github.com/ShariieG/Vehicle-Registration) | Console app for vehicle records with input validation | `Java` `OOP` |
 | [**Java practice series**](https://github.com/ShariieG/Cognifyz-Technologies-Java-Level-1-Practice-Projects) | Cognifyz Level 1 and [Level 2](https://github.com/ShariieG/Cognifyz-Technologies-Java-Level-2-Projects-) projects, including a Tic Tac Toe game | `Java` |
 
