@@ -2,139 +2,101 @@
 
 # Hi, I'm Sharon Galela 👋
 
-**Junior Software Engineer · Power BI Data Analyst · Azure Certified**
+**Junior Data Analyst @ Regenesys Business School · Power BI Developer · Java Software Engineer**
 
-*Building data-driven applications and BI solutions from Johannesburg, South Africa*
+*I build the dashboards, data pipelines and apps that turn messy operational data into decisions. Based in Johannesburg, South Africa.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-sharon--galela-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sharon-galela-6998bb265)
-[![GitHub](https://img.shields.io/badge/GitHub-ShariieG-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ShariieG)
 [![Email](https://img.shields.io/badge/Email-n.sharongalela%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:n.sharongalela@gmail.com)
-[![Open to Work](https://img.shields.io/badge/Status-Open%20to%20Opportunities-brightgreen?style=flat-square)]()
+[![Power BI Certified](https://img.shields.io/badge/Microsoft%20Certified-Power%20BI%20Data%20Analyst-F2C811?style=flat-square&logo=powerbi&logoColor=black)](https://learn.microsoft.com/en-us/users/sharongalelaprovidencesoftwareza-7169/credentials/1f4672e3e92b4008)
+[![Oracle Java](https://img.shields.io/badge/Oracle%20Certified-Java%20SE%208-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](#-certifications)
 
 </div>
 
 ---
 
-## About me
+## 👩🏾‍💻 About me
 
-Junior Software Engineer and certified Power BI Data Analyst with hands-on experience in software development, business intelligence, and process automation. Currently building production Power BI dashboards and automated data workflows at **Providence Software Solutions**.
+I work where **data and software meet**. At **Regenesys Business School** I deliver Power BI reporting and ad-hoc analytics for Academics, Sales, Marketing, Finance and Corporate Education. Before that I built Microsoft 365 data pipelines and production dashboards at Providence Software Solutions, and Zoho business apps at Demisize.
 
-I bring a rare combination of development skill and data analysis expertise — I can build the application *and* tell the story the data is revealing. My work spans Java application development, Azure cloud services, Power BI reporting, and RPA automation.
+I can model the data, automate how it gets there, *and* write the application around it:
 
----
-
-## 📊 Power BI & data analytics
-
-> **Microsoft Certified: Power BI Data Analyst Associate** — Sep 2025
-
-### Live production dashboards 
-
-| Dashboard | Purpose | Impact |
-|---|---|---|
-| [**Security Log Dashboard**](https://github.com/ShariieG/Security-Operations-Center-Dashboard) | Monitor user activity, identify risky users, strengthen security posture | Real-time threat visibility across the organisation |
-| [**Microsoft Licensing Dashboard**](https://github.com/ShariieG/Microsoft-365-Licensing-Dashboard) | Analyse software allocation and utilisation across the business | Reduced costs by identifying underused licences |
-| [**Prison Communications Analytics**](https://github.com/ShariieG/Secure-Prison-Communications-Analytics-Dashboard) | Secure institutional communications analytics with drill-through reporting | Centralised reporting with zero manual intervention |
-
-### Core BI skills
-
-| Area | Tools & techniques |
-|---|---|
-| **Data modelling** | Star schema, relationships, calculated columns, DAX measures |
-| **Data transformation** | Power Query (M language), cleaning, merging, reshaping |
-| **Visualisation** | Interactive dashboards, drill-throughs, slicers, bookmarks, custom visuals |
-| **Automation** | Power Automate, Microsoft Entra ID connectors, SharePoint integration |
-| **Data sources** | SQL Server, Excel, CSV, REST APIs, Azure, Microsoft 365 |
-| **Python analytics** | Pandas, Matplotlib, Jupyter Notebook, trend & time-series analysis |
-
-### Featured data project
-
-**🦠 COVID-19 South Africa — Data Analysis** · [View Repository](https://github.com/ShariieG/Covid-analysis-project)
-
-End-to-end analysis of South African COVID-19 trends covering data ingestion, cleaning, EDA, and multi-chart visualisation of case, recovery, and mortality trends.
-
-`Python` `Pandas` `Matplotlib` `Jupyter Notebook` `Data Cleaning` `Time-Series Visualisation`
+- 📊 **BI & analytics:** Power BI (DAX, Power Query, star schemas), SQL, Excel, Python (Pandas)
+- ⚙️ **Automation & data engineering:** Power Automate, Microsoft Graph API, Entra ID, SharePoint
+- ☕ **Software engineering:** Java (OOP, Swing, backend logic), JavaScript, HTML/CSS
 
 ---
 
-## 💼 Professional experience
+## 📊 Featured dashboards
 
-### Junior Software Engineer — Providence Software Solutions `Mar 2026 – Present`
+| Project | What it does | Built with |
+|---|---|---|
+| [**SOC Log Analytics Dashboard**](https://github.com/ShariieG/Security-Operations-Center-Dashboard) | Security telemetry pipeline from Entra ID sign-in logs to KPI dashboards: authentication success rate, failed sign-ins, high-risk events, drill-through root cause | `Power BI` `Graph API` `Power Automate` `DAX` |
+| [**Microsoft 365 Licensing & Compliance**](https://github.com/ShariieG/Microsoft-365-Licensing-Dashboard) | Licence consumption, overage alerts, SKU health, MFA adoption and inactive-account remediation | `Power BI` `DAX` `Entra ID` |
+| [**License Recharge Dashboard**](https://github.com/ShariieG/License-Recharge-Dashboard) | Quarterly recharge of Microsoft 365 licence costs to 20+ departments, with an auditable cost-allocation model | `Power BI` `Data Modelling` `Finance` |
+| [**Secure Prison Communications Analytics**](https://github.com/ShariieG/Secure-Prison-Communications-Analytics-Dashboard) | SOC-style command centre over call detail records: answer-seizure ratio, drop rate, access violations | `Power BI` `CDR Modelling` `DAX` |
+| [**Customer Churn Analysis (Excel)**](https://github.com/ShariieG/Churn-Excel-Dashboard) | 6,687 telecom customers: 26.9% churn overall, 46.3% on month-to-month contracts, 61.8% in California | `Excel` `PivotTables` `Power Query` |
+| [**COVID-19 Data Analysis**](https://github.com/ShariieG/Covid-analysis-project) | Cleaning, EDA and time-series visualisation of cases, recoveries and deaths | `Python` `Pandas` `Seaborn` `Jupyter` |
 
-- Built an internal company intranet using SharePoint Developer tools, HTML, CSS, and JavaScript
-- Upgraded and maintained the company blog on WordPress with custom HTML/CSS/JS enhancements
-- Designed automated data extraction workflows from Microsoft Entra ID via Power Automate into SharePoint
-- Built a Power BI security log dashboard to monitor user activity and identify risky users
-- Developed a Microsoft licensing dashboard that identified underused applications and reduced software costs
-
-### Junior Software Engineer — Demisize `Jun 2023 – Feb 2025`
-
-- Managed company website and partner e-commerce site via Zoho Forms & Zoho Sites — 99% uptime over 12 months
-- Optimised site content and performance, boosting user engagement by 20% and cutting page load times by 25%
-- Built custom apps in Zoho Creator (Deluge): Carbon Footprint Calculator, BEEE Calculator
-- Improved data accuracy by 90%, reduced manual work by 50%, increased operational efficiency by 30%
-- Automated Zoho tools saving 6 hours/week in admin tasks
-- Supported a 20-person team, resolving 95% of technical issues within 24 hours
-
-### Student Assistant — Java & C++ — North-West University `Feb 2022 – Jul 2023`
-
-- Graded 50+ assignments and exams per semester with 100% accuracy
-- Supported 30+ students weekly in lab sessions; helped improve average scores by 15%
-
-### Data Analyst Intern — Quantify Your Future `Nov 2021 – Feb 2022`
-
-- Data capturing, cleaning, and visualisation across company datasets
-- Analysis led to a 10% improvement in operational efficiency
-- Built data models to support strategic decision-making
+> Dashboards built on client or company data use synthetic or anonymised sample data. Each repo explains its data.
 
 ---
 
-## 📂 Projects
+## ☕ Software projects
 
-### Java applications
-
-| Project | Description | Stack |
+| Project | What it does | Built with |
 |---|---|---|
-| [**Moodifyx**](https://github.com/ShariieG/Moodifyx) | Music player with mood-based song selection via text & facial expression | `Java Swing` `GUI` `OOP` |
-| [**TechResuMake**](https://github.com/ShariieG/TechResuMake) | Desktop resume builder with GUI forms and exportable templates | `Java Swing` `File I/O` |
-| [**ParkEasy**](https://github.com/ShariieG/Park-Easy-BackEnd) | Parking management backend — bookings, access codes, availability tracking | `Java` `OOP` `ArrayList` |
-| [**Vehicle Registration System**](https://github.com/ShariieG/Vehicle-Registration) | Console app for vehicle record management with input validation | `Java` `OOP` |
-| [**BMI Calculator**](https://github.com/ShariieG/BMI-Calculator) | BMI & Total Body Water calculator with health recommendations | `Java` `Console I/O` |
+| [**ParkEasy**](https://github.com/ShariieG/Park-Easy-BackEnd) | Parking management backend: booking, gate entry with a 15-minute grace period, duration tracking and fee calculation | `Java` `OOP` |
+| [**Moodifyx**](https://github.com/ShariieG/Moodifyx) | Desktop music player that picks songs to match your mood, with text-based mood detection and your own uploads | `Java Swing` `Audio` |
+| [**TechResuMake**](https://github.com/ShariieG/TechResuMake) | Resume builder with templates, scoring and live preview | `Java Swing` `File I/O` |
+| [**Vehicle Registration**](https://github.com/ShariieG/Vehicle-Registration) | Console app for vehicle records with input validation | `Java` `OOP` |
+| [**Java practice series**](https://github.com/ShariieG/Cognifyz-Technologies-Java-Level-1-Practice-Projects) | Cognifyz Level 1 and [Level 2](https://github.com/ShariieG/Cognifyz-Technologies-Java-Level-2-Projects-) projects, including a Tic Tac Toe game | `Java` |
 
-### Practice series
+---
 
-| Project | Focus | Stack |
-|---|---|---|
-| [**Java Level 1 Projects**](https://github.com/ShariieG/Cognifyz-Technologies-Java-Level-1-Practice-Projects) | Temperature Converter, Palindrome Checker, Grade Calculator, Password Generator | Java Fundamentals |
-| [**Java Level 2 Projects**](https://github.com/ShariieG/Cognifyz-Technologies-Java-Level-2-Projects-) | Tic Tac Toe, exception handling, modular design | `Java` `OOP` `Arrays` |
+## 💼 Experience
+
+**Junior Data Analyst** · Regenesys Business School · `Jul 2026 – Present`
+Delivered 40+ analytics requests in my first three months across six divisions. I build and maintain leadership dashboards (student and module feedback, sales leads, graduate impact) and CHE throughput reporting for seven programmes.
+
+**Junior Software Engineer (Data & BI)** · Providence Software Solutions · `Mar – Jul 2026`
+Built Entra ID → Power Automate → SharePoint pipelines and three production Power BI dashboards: security logs, M365 licensing and prison communications.
+
+**Junior Software Engineer** · Demisize · `Jun 2023 – Feb 2025`
+Built Zoho Creator compliance apps (Carbon Footprint and B-BBEE calculators) that improved data accuracy by 90% and cut manual reporting by 50%.
+
+**Student Assistant (Java & C++)** · North-West University · `Feb 2022 – Jul 2023`
+**Data Analyst Intern** · Quantify Your Future · `Nov 2021 – Feb 2022`
 
 ---
 
 ## 🛠️ Tech stack
 
-**Languages**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-
-**Data & analytics**
+**Data & BI**
 
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=microsoftpowerautomate&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 
-**Cloud & tools**
+**Automation & cloud**
 
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square&logo=microsoftpowerautomate&logoColor=white)
 ![Azure](https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 ![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white)
 ![UiPath](https://img.shields.io/badge/UiPath-FA4616?style=flat-square&logo=uipath&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
 ![Zoho](https://img.shields.io/badge/Zoho%20Creator-E42527?style=flat-square&logo=zoho&logoColor=white)
+
+**Software**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
@@ -142,52 +104,38 @@ End-to-end analysis of South African COVID-19 trends covering data ingestion, cl
 
 | Certification | Issuer | Date |
 |---|---|---|
-| Microsoft Certified: Azure AI Fundamentals | Microsoft / FMTALI | Dec 2025 |
-| Microsoft Certified: Power BI Data Analyst Associate | Microsoft / FMTALI | Sep 2025 |
-| Oracle Certified Associate: Java SE 8 Programmer (OCA) | Oracle / FMTALI | Sep 2025 |
-| Java (Beginner to Expert) | Udemy | Jul 2025 |
-| Microsoft Certified: Azure Fundamentals (AZ-900) | Microsoft / FMTALI | Jun 2025 |
-| Automation Explorer Training | UiPath Academy | Aug 2024 |
-| Certified Facilitator & Assessor (NQF 5) | Trojan Training Solutions | 2023 |
+| Microsoft Certified: Azure AI Fundamentals | Microsoft | Dec 2025 |
+| [Microsoft Certified: Power BI Data Analyst Associate (PL-300)](https://learn.microsoft.com/en-us/users/sharongalelaprovidencesoftwareza-7169/credentials/1f4672e3e92b4008) | Microsoft | Nov 2025 |
+| Oracle Certified Associate: Java SE 8 Programmer | Oracle | Sep 2025 |
+| [Microsoft Certified: Azure Fundamentals (AZ-900)](https://learn.microsoft.com/en-us/users/sharongalelaprovidencesoftwareza-7169/credentials/772776ba8d88c6a4) | Microsoft | Jun 2025 |
+| [Excel Fundamentals Skill Track](https://www.datacamp.com/completed/statement-of-accomplishment/track/fd04938bc76bfa46c74a4e9f07be084c6300a435) | DataCamp | Sep 2026 |
+| [Java Fundamentals Skill Track](https://www.datacamp.com/completed/statement-of-accomplishment/track/0ae071323b3cb41615ed7d01a5e565cdb4aa2c89) | DataCamp | Jan 2026 |
+| UiPath Automation Explorer Training | UiPath Academy | Aug 2024 |
+
+Plus 26 DataCamp courses across Power BI, DAX, SQL, Excel, Python and Java. The full list is on [LinkedIn](https://www.linkedin.com/in/sharon-galela-6998bb265/details/certifications/).
 
 ---
 
 ## 🎓 Education
 
-**Software Development & Data Analytics Program**
-Afrika Tikkun — Faith Mangope Technology and Leadership Institute *(Apr 2025 – Feb 2026)*
-
-**Full Stack Developer Certificate**
-FNB App Academy *(May 2025 – Jul 2025)*
-32 credits · HTML/CSS · APIs · Backend logic · SDLC · AI fundamentals
-
-**Bachelor of Science in Information Technology** *(Partially complete)*
-North-West University *(Feb 2020 – Nov 2023)*
-NQF 5: 74% average · NQF 6: 75% average
+- **Software Development & Data Analytics Programme:** Afrika Tikkun / FMTALI *(Apr 2025 – Feb 2026)*
+- **Full Stack Developer Certificate:** FNB App Academy *(May – Jul 2025)*
+- **BSc Information Technology (partially completed):** North-West University *(2020 – 2023)*
 
 ---
 
-## 🌱 Currently focusing on
+## 🌱 Currently learning
 
-- Advanced Java & design patterns
-- Full-stack development (backend-first approach)
-- Data structures & algorithms for technical interviews
-- Scalable cloud-integrated Java applications
-- Expanding Power BI with Azure Synapse & advanced DAX
-
----
-
-## 📫 Get in touch
-
-Open to roles in **software development**, **data analytics**, **BI engineering**, or hybrid positions where both skills are valued.
-
-- **LinkedIn:** [linkedin.com/in/sharon-galela-6998bb265](https://www.linkedin.com/in/sharon-galela-6998bb265)
-- **GitHub:** [github.com/ShariieG](https://github.com/ShariieG)
-- **Email:** n.sharongalela@gmail.com
-- **Phone:** 081 419 6887
+- Data modelling in Power BI and Power Pivot
+- Azure security and monitoring for developers
+- Intermediate Python for developers
 
 ---
 
 <div align="center">
-<sub>📍 Johannesburg, Springs · Open to remote, hybrid & on-site roles</sub>
+
+**Let's connect:** I'm always happy to talk BI, analytics and data-driven apps.
+
+<sub>📍 Johannesburg, South Africa</sub>
+
 </div>
